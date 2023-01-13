@@ -2,6 +2,8 @@
 * Use webpage to share achievements and goals with fellow users
 * I want to post personal messages with included pictures and video as options
 * I want to send private messages to others individually or as a group
+* I want to like/rate post from fellow members
+* I want to view post by chronological or popularity
 
 
 # MVP
