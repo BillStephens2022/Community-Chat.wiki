@@ -19,7 +19,7 @@
 * Bill - Backend (passport/ login auth,)
 * Andre - Frontend (handlebars/page) / Backend(routing) 
 
-#Tech to be Used
+# Tech to be Used
 * Node.js
 * Express
 * MYSQL
