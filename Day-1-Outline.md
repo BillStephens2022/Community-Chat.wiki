@@ -14,16 +14,16 @@
 * comment and respond to posts
 
 # Roles & Development Team
-*Jake - Frontend (handlebars/pages) / Backend (socketio)
-*Peter - Backend( Routing, database, cloudinary)
-*Bill - Backend (passport/ login auth,)
-*Andre - Frontend (handlebars/page) / Backend(routing) 
+* Jake - Frontend (handlebars/pages) / Backend (socketio)
+* Peter - Backend( Routing, database, cloudinary)
+* Bill - Backend (passport/ login auth,)
+* Andre - Frontend (handlebars/page) / Backend(routing) 
 
 #Tech to be Used
-*Node.js
-*Express
-*MYSQL
-*sequelize
-*passport
-*Cloudinary
-*socketio
+* Node.js
+* Express
+* MYSQL
+* sequelize
+* passport
+* Cloudinary
+* socketio
