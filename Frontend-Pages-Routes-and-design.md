@@ -13,4 +13,5 @@
 * append img and vids to post
 ### Homepage 
 * List of posts by user organized by time and rating 
-* User post (display by card) needs a visual element, txt element, display poster, and like/ rating system
+* User post (display by card) needs a visual element, txt element, display blog post author, and like/ rating system
+* be able to add comments to post & show limited comments( Use template engine to allow every post to have a page and append all comments)
