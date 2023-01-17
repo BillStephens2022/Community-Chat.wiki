@@ -8,7 +8,7 @@
 * Nav Bar ( static stuck to top alignment )
 * Offcanvas chat list 
 ### Profile Page
-*Edit Name/DOB/Profile Pic
+* Edit Name/DOB/Profile Pic
 * add a blog post
 * append img and vids to post
 ### Homepage 
